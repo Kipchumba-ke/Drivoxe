@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from "./assets/home"
-import GetCarList from './assets/GetCarList';
+import GetPlaneList from "./assets/GetPlaneList"
 
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/cars" element={<GetCarList />} />
+        <Route path="/cars" element={<GetPlaneList />} />
       </Routes>
     </BrowserRouter>
   )
