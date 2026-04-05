@@ -64,7 +64,7 @@ function Home() {
         </div>
         <div className="home-hero">
             <h2 className='home-hero-title'>HOME/AIRCRAFT</h2>
-            <p className='home-hero-description'>Our impressive fleet</p>
+            <p className='home-hero-desc'>Our impressive fleet</p>
         </div>
         <img className='home-hero-image' src='https://images.pexels.com/photos/19990668/pexels-photo-19990668.jpeg' alt="Plane Photo on tarmac by Jeffry Surianto" />
         <ul className='plane-list'>
@@ -78,6 +78,11 @@ function Home() {
 
         <div className="plane-results-section">
             <GetPlaneList manufacturer={selectedManufacturer} />
+        </div>
+        <div className="home-hero-description-section">
+            <h3 className='home-hero-description'>FIND YOUR PERFECT PLANE.</h3>
+            <p className='home-hero-description'>Explore our extensive fleet of aircraft and book <br/>Your dream Plane with us</p>
+            <p className='home-hero-description'><span className='home-hero-description-span'>Let`s Fly with Us</span></p>
         </div>
         
     </div>
